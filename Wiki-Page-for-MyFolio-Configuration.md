@@ -5,9 +5,6 @@ Generate a Github personal access token using these [instructions](https://help.
 ## What is that token and why do I need it?
 Tokens are used to access the [Github API](https://docs.github.com/), and is used to get your contents from Github, about your profile and also your Pinned Repositories. See the sections [Github Profile](https://developerfolio.js.org/#contact) and [Open Source](https://developerfolio.js.org/#opensource) sections.
 
-![Open Source Section](#)
-![profile-section](#)
-
 # Steps to Set Personal Access Token
 ## On Windows (Using Command Prompt(aka cmd) or Powershell)
 1. Open a command prompt windows(&#8862; Win+R; type cmd and enter) 
